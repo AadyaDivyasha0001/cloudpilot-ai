@@ -1,14 +1,23 @@
 # CloudPilot AI
 
-AI Powered Cloud Cost Optimization Platform
+CloudPilot AI is an enterprise-grade cloud cost optimization and analytics platform.
 
-Tech Stack
+## Tech Stack
 
 - Next.js
-- Express
+- React
+- Express.js
+- TypeScript
 - PostgreSQL
-- Redis
-- Python
-- FastAPI
-- AWS SDK
-- Docker
+- Prisma
+- JWT Authentication
+
+## Features
+
+- JWT Authentication
+- Role-Based Access Control
+- PostgreSQL Database
+- Prisma ORM
+- Cloud Resource Management
+- AI Cost Optimization (In Progress)
+- Cloud Dashboard (In Progress)
