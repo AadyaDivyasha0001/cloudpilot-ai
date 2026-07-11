@@ -21,3 +21,4 @@ CloudPilot AI is an enterprise-grade cloud cost optimization and analytics platf
 - Cloud Resource Management
 - AI Cost Optimization (In Progress)
 - Cloud Dashboard (In Progress)
+- THE PROJECT IS CURRENTLY IN PROGESS.
